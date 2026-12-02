@@ -2,7 +2,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-df = pd.read_csv("wifi_raw_samples.csv")
+df = pd.read_csv("data/wifi_raw_samples.csv")
 df["x"] = pd.to_numeric(df["x"], errors="coerce")
 df["y"] = pd.to_numeric(df["y"], errors="coerce")
 df["rssi_dbm"] = pd.to_numeric(df["rssi_dbm"], errors="coerce")
