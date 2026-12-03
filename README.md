@@ -1,6 +1,6 @@
 # Mapping Indoor Wi-Fi Signal Strength
 
-Interpolating sparse RSSI measurements and clustering coverage zones with leave-one-out error analysis (NP course project, Kutaisi International University).
+Interpolating sparse RSSI measurements and clustering coverage zones with leave-one-out error analysis.
 
 Everything is in one notebook, `wifi_rssi_mapping_floorplan.ipynb`. It loads the Wi-Fi measurements captured by `data_preparation.py`, rebuilds a signal map with six methods, clusters the map into zones, and runs the error and sensitivity analysis.
 
@@ -8,7 +8,7 @@ Everything is in one notebook, `wifi_rssi_mapping_floorplan.ipynb`. It loads the
 
 | File | What it is |
 |---|---|
-| `wifi_rssi_mapping_floorplan.ipynb` | The whole project: data, methods, results, sensitivity analysis, conclusions |
+| `wifi_rssi_mapping.ipynb` | The whole project: data, methods, results, sensitivity analysis, conclusions |
 | `data_preparation.py` | Data collection script that captures Wi-Fi signal strength (in dBm) at specific coordinates and generates `wifi_raw_samples.csv` |
 | `wifi_raw_samples.csv` | The raw measurements produced by `data_preparation.py` (5 readings at each of 31 locations, 155 rows) |
 | `README.md` | This file |
